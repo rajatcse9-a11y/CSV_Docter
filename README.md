@@ -33,7 +33,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/CSV_Doctor.git
+git clone https://github.com/rajatcse9-a11y/CSV_Docter.git
 cd CSV_Doctor
 
 # 2. Create a virtual environment (optional but recommended)
